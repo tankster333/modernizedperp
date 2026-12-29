@@ -1,0 +1,8 @@
+"perp"
+{
+	"base"		"base"
+	"title"		"PERP (Modernized GLua)"
+	"maps"		"^rp_"
+	"menusystem"	"1"
+	"workshopid"	""
+}
